@@ -1,3 +1,5 @@
+
+
 # vue-json-form
 
 [![Version npm](https://img.shields.io/npm/v/vue-json-form.svg)](https://www.npmjs.com/package/vue-json-form)
@@ -20,7 +22,7 @@ TODOs:
 
 ## Usage
 
-```javascript
+```bash
 git clone https://github.com/fluency03/vue-json-form
 cd vue-json-form
 npm install
